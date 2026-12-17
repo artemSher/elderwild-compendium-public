@@ -99,6 +99,32 @@ nav a:last-child { border: 1px solid #dbb27655; padding: .44rem .82rem; border-r
 .clan-grid article, .profile-grid article { padding: 1.1rem; }
 .clan-grid h2 { font-size: 1.6rem; margin-bottom: .45rem; }
 .clan-grid p, .prose p, .prose li { color: var(--muted); }
+.clan-guide { padding-bottom: 5rem; }
+.guide-index { display: flex; flex-wrap: wrap; gap: .45rem; padding: 1.15rem 0 1.8rem; border-bottom: 1px solid var(--line); }
+.guide-index a { padding: .35rem .7rem; border: 1px solid #dbb27652; border-radius: 2px; color: var(--gold); font-size: .88rem; }
+.guide-index a:hover { background: #dbb27620; }
+.guide-section { scroll-margin-top: 1.5rem; padding: 3rem 0; border-bottom: 1px solid var(--line); }
+.guide-section h2 { font-size: clamp(2.2rem, 4vw, 3.5rem); margin: .25rem 0 1.2rem; }
+.guide-section h3 { font-size: 1.45rem; margin-bottom: .5rem; }
+.guide-section p, .guide-section li { max-width: 72ch; color: var(--muted); }
+.guide-section p + p { margin-top: 1rem; }
+.guide-section strong { color: var(--text); font-weight: 650; }
+.guide-section ol { padding-left: 1.3rem; margin: 1.2rem 0 0; }
+.guide-section li + li { margin-top: .65rem; }
+.guide-columns { display: grid; grid-template-columns: minmax(0, 2fr) minmax(240px, 1fr); gap: 2rem; }
+.guide-note { background: var(--panel); border-left: 2px solid var(--gold); padding: 1.25rem 1.45rem; margin-top: 1.4rem; }
+.guide-columns .guide-note { margin-top: 0; align-self: start; }
+.guide-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; margin: 1.25rem 0; }
+.guide-cards article { background: var(--panel); border: 1px solid var(--line); padding: 1.1rem; }
+.guide-section .clan-grid { margin: 1.25rem 0; }
+.guide-table-wrap { overflow-x: auto; margin: 1.2rem 0; }
+.guide-table { width: 100%; border-collapse: collapse; min-width: 570px; text-align: left; }
+.guide-table th, .guide-table td { border-bottom: 1px solid var(--line); padding: .75rem 1rem .75rem 0; vertical-align: top; }
+.guide-table th { color: var(--gold); font-size: .9rem; }
+.guide-table td:first-child { color: var(--text); white-space: nowrap; }
+.guide-section code, .guide-section kbd { color: var(--gold); overflow-wrap: anywhere; }
+.guide-section kbd { display: inline-block; border: 1px solid #dbb27655; padding: 0 .28rem; border-radius: 3px; font: inherit; }
+.guide-end { margin-top: 1.5rem !important; color: var(--text) !important; }
 .profile-grid { margin-top: 1.15rem; }
 .profile-grid article span { display: block; margin-top: .9rem; font-size: .9rem; color: var(--gold); }
 .two-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
@@ -133,4 +159,6 @@ nav a:last-child { border: 1px solid #dbb27655; padding: .44rem .82rem; border-r
   .filters label:first-child { grid-column: 1 / -1; }
   [data-page="videos"] .filters label { grid-column: 1 / -1; }
   .footer-layout { align-items: start; padding-block: 1rem; flex-wrap: wrap; }
+  .guide-columns, .guide-cards { grid-template-columns: 1fr; }
+  .guide-section { padding-block: 2.4rem; }
 }
