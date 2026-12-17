@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111114">
+<meta name="description" content="Русскоязычные видео про моды Elderwild.">
+<title>Видеообзоры · Elderwild</title>
+<link rel="stylesheet" href="/elderwild-compendium-public/assets/site.css">
+<script src="/elderwild-compendium-public/assets/catalog.js" defer></script>
+</head>
+<body data-page="videos">
+<a class="skip" href="#main">К содержанию</a>
+<header class="site-header">
+  <div class="shell header-layout">
+    <a class="brand" href="/elderwild-compendium-public/" aria-label="Elderwild, главная"><span class="crest" aria-hidden="true">✦</span><span>Elderwild</span></a>
+    <nav aria-label="Основная навигация"><a href="/elderwild-compendium-public/">О сборке</a><a href="/elderwild-compendium-public/mods/">Моды</a><a href="/elderwild-compendium-public/videos/" aria-current="page">Видеообзоры</a><a href="/elderwild-compendium-public/clanlands/">Кланы</a><a href="/elderwild-compendium-public/start/">Как начать</a></nav>
+  </div>
+</header>
+<main id="main"><div class="shell page-intro"><p class="eyebrow">Библиотека Elderwild</p><h1>Видеообзоры</h1><p class="lead">Подборка русскоязычных обзоров на YouTube. В карточках указано, что разбирают в ролике.</p></div>
+<section class="shell directory" aria-label="Видеообзоры">
+  <form class="filters" id="filters" role="search">
+      <label>Поиск<input id="query" type="search" placeholder="Название мода" autocomplete="off"></label>
+      <label>Раздел<select id="section"><option value="">Все разделы</option></select></label>
+      <label id="profile-label">Профиль<select id="profile"><option value="">Все профили</option>
+      <option value="01-zero">Нулевой</option><option value="02-small">Малый</option><option value="04-maximum">Максимум</option></select></label>
+    </form>
+  <p id="results-status" class="result-status" aria-live="polite">Загрузка каталога…</p>
+  <div class="video-grid" id="results"></div>
+  <div id="pagination" class="pagination" hidden>
+    <button class="button outline" type="button" id="more">Показать ещё</button>
+  </div>
+  <noscript><p>Для фильтров каталога включи JavaScript.</p></noscript>
+</section></main>
+<footer class="site-footer"><div class="shell footer-layout">
+  <a class="brand" href="/elderwild-compendium-public/"><span class="crest" aria-hidden="true">✦</span>Elderwild</a>
+  <span>Minecraft Java · 1.20.1 · Forge</span>
+  <a href="/elderwild-compendium-public/start/">Подготовиться к игре</a>
+</div></footer>
+</body></html>
